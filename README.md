@@ -1,2 +1,3 @@
 # AICD
-AI-Empowered Career Development
+AI-Empowered Career Development - FAQ
+
